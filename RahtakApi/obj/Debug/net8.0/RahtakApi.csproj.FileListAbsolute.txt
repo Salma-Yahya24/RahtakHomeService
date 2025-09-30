@@ -342,12 +342,6 @@ E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\scopedcs
 E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets.build.json
 E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets.development.json
 E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets\msbuild.RahtakApi.Microsoft.AspNetCore.StaticWebAssets.props
-E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets\msbuild.RahtakApi.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
-E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets\msbuild.build.RahtakApi.props
-E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.RahtakApi.props
-E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.RahtakApi.props
-E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets.pack.json
 E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\RahtakApi.csproj.Up2Date
 E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\RahtakApi.dll
 E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\refint\RahtakApi.dll
@@ -357,3 +351,8 @@ E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\ref\Raht
 E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\bin\Debug\net8.0\RahtakApi.staticwebassets.runtime.json
 E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Courses\Rwad\final project\back\RahtakApi\RahtakApi\obj\Debug\net8.0\staticwebassets.build.json.cache

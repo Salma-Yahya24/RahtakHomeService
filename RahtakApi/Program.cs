@@ -109,15 +109,13 @@ namespace RahtakApi
             app.UseCors("AllowSpecificOrigins");
 
             // ✅ تفعيل Swagger فقط في وضع التطوير
-            if (app.Environment.IsDevelopment())
+            app.UseSwagger();
+            app.UseSwaggerUI(options =>
             {
-                app.UseSwagger();
-                app.UseSwaggerUI(options =>
-                {
-                    options.SwaggerEndpoint("/swagger/v1/swagger.json", "Rahtak API v1");
-                    options.RoutePrefix = "swagger";
-                });
-            }
+                options.SwaggerEndpoint("/swagger/v1/swagger.json", "Rahtak API v1");
+                options.RoutePrefix = "swagger";
+            });
+
 
             // ✅ تفعيل Authentication & Authorization
             app.UseAuthentication();

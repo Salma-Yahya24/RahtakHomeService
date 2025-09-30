@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RahtakApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0df1a9e04571af9b31d134424bf73496e17b3f6a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92c8c6db47c0ddb00fb2b0d559ac7fbc1133743b")]
 [assembly: System.Reflection.AssemblyProductAttribute("RahtakApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RahtakApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
