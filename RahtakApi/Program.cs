@@ -108,7 +108,7 @@ namespace RahtakApi
             // ✅ تفعيل CORS باستخدام نفس اسم السياسة
             app.UseCors("AllowSpecificOrigins");
 
-            // ✅ تفعيل Swagger فقط في وضع التطوير
+            // تفعيل sawgger ل dev, deployment
             app.UseSwagger();
             app.UseSwaggerUI(options =>
             {
